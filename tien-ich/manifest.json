@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Lọc tin thầu",
+  "version": "1.1.1",
+  "description": "Điền sẵn tìm kiếm nâng cao theo hàng hóa, đọc kết quả tìm kiếm đang mở trên muasamcong, lọc theo từ khóa và ghi vào bảng tính.",
+  "minimum_chrome_version": "102",
+  "action": { "default_title": "Lọc tin thầu", "default_popup": "popup.html" },
+  "background": { "service_worker": "nen.js" },
+  "options_ui": { "page": "caidat.html", "open_in_tab": true },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://muasamcong.mof.gov.vn/*",
+    "https://script.google.com/macros/*",
+    "https://script.googleusercontent.com/*"
+  ]
+}

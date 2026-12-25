@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Lọc tin thầu</title><link rel="stylesheet" href="giao-dien.css"></head>
+<body class="popup">
+<header><h1>Lọc tin thầu</h1><span id="ketnoi" class="ketnoi">Đang kiểm tra…</span>
+<button id="caidat" type="button">Cài đặt</button></header>
+<form id="tim">
+<h2>Tìm theo hàng hóa</h2>
+<div class="hang"><select id="loai" aria-label="Loại tin">
+<option value="IB">Thông báo mời thầu</option><option value="RQ">Yêu cầu báo giá</option><option value="PL">Kế hoạch LCNT</option></select>
+<input id="hang" list="dsHang" required aria-label="Tên hàng hóa" placeholder="Tên hàng hóa"><datalist id="dsHang"></datalist></div>
+<div class="hang"><label><input id="conHan" type="checkbox"> <span id="chuConHan"></span></label>
+<button type="submit">Điền sẵn</button></div>
+<small>Tiện ích điền biểu mẫu tìm kiếm nâng cao. Bạn bấm Tìm kiếm trên trang, chờ kết quả rồi mở lại tiện ích.</small>
+</form>
+<main><div id="tom" role="status">Đang đọc trang…</div><div id="ds"></div></main>
+<footer><button id="ghi" class="chinh" type="button" disabled>Ghi vào bảng</button>
+<p id="bao" role="status"></p></footer>
+<script src="loc.js"></script><script src="may-chu.js"></script>
+<script src="doc-trang.js"></script><script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Cài đặt · Lọc tin thầu</title><link rel="stylesheet" href="giao-dien.css"></head>
+<body class="caidat">
+<main>
+<h1>Cài đặt Lọc tin thầu</h1>
+<form id="mau">
+<label class="o">Địa chỉ máy chủ (WT_URL)<input id="diaChi" type="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec"></label>
+<label class="o">Khóa (WT_BOT_KEY)<small>Chỉ lưu trong Chrome trên máy này.</small><input id="khoa" type="password" autocomplete="off"></label>
+<label class="o">Từ khóa sản phẩm<small>Mỗi dòng một từ khóa, có dấu.</small><textarea id="tuKhoa" rows="8" placeholder="Ví dụ: găng tay phẫu thuật"></textarea></label>
+<label class="o">Từ loại trừ<small>Tin có từ này trong tên sẽ bị bỏ qua.</small><textarea id="loaiTru" rows="2"></textarea></label>
+<label class="o">Bệnh viện theo dõi<small>Gói vật tư, hóa chất của các đơn vị này được đưa vào mục "Cần xem danh mục".</small><textarea id="benhVien" rows="4" placeholder="Mỗi dòng một tên, đúng như trên muasamcong"></textarea></label>
+<label class="o">Từ nhận ra gói lớn<small>Dùng cùng ô Bệnh viện theo dõi.</small><textarea id="tuGoiLon" rows="6" placeholder="Ví dụ: vật tư"></textarea></label>
+<button class="chinh" type="submit">Lưu và kiểm tra kết nối</button>
+<p id="bao" role="status"></p>
+</form>
+</main>
+<script src="loc.js"></script><script src="may-chu.js"></script><script src="caidat.js"></script>
+</body>
+</html>

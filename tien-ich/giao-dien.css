@@ -1,0 +1,31 @@
+:root { color-scheme: light; --chinh: #0f4871; --vien: #d5dde5; --mo: #5b6875; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 "Segoe UI", system-ui, sans-serif; color: #1c2833; background: #fff; }
+body.popup { width: 440px; }
+header { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--vien); }
+h1 { font-size: 15px; margin: 0; flex: 1; }
+main { padding: 12px 14px; }
+button { font: inherit; padding: 7px 12px; border: 1px solid var(--vien); border-radius: 6px; background: #fff; color: inherit; cursor: pointer; }
+button.chinh { background: var(--chinh); border-color: var(--chinh); color: #fff; font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 2px solid #2b7de0; outline-offset: 2px; }
+.ketnoi { font-size: 12px; color: var(--mo); }
+.tot { color: #17713a; } .loi { color: #b3261e; }
+#tim { padding: 0 14px 12px; border-bottom: 1px solid var(--vien); }
+#tim small { color: var(--mo); }
+.hang { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
+.hang select, .hang input[list] { font: inherit; padding: 7px 8px; border: 1px solid var(--vien); border-radius: 6px; background: #fff; min-width: 0; }
+.hang input[list], .hang label { flex: 1; }
+#ds { max-height: 250px; overflow: auto; }
+h2 { font-size: 13px; margin: 12px 0 4px; }
+.tin { display: flex; gap: 8px; padding: 8px 0; border-top: 1px solid var(--vien); }
+.tin input { margin-top: 3px; }
+.tin b { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.tin small { display: block; color: var(--mo); }
+footer { padding: 10px 14px; border-top: 1px solid var(--vien); }
+#ghi { width: 100%; }
+#bao { margin: 8px 0 0; } #bao:empty { display: none; }
+body.caidat main { max-width: 640px; margin: 0 auto; }
+label.o { display: block; margin: 14px 0; font-weight: 600; }
+label.o small { display: block; font-weight: 400; color: var(--mo); }
+label.o input, label.o textarea { display: block; width: 100%; margin-top: 4px; padding: 8px; font: inherit; font-weight: 400; border: 1px solid var(--vien); border-radius: 6px; }
